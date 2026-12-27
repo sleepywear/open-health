@@ -1,5 +1,14 @@
 # Open Health
 
+<p align="center">
+  <a href="https://github.com/sleepywear/open-health/commits/main"><img src="https://img.shields.io/github/last-commit/sleepywear/open-health/main?label=open-health%20updated" alt="open-health last commit" /></a>
+  <a href="https://github.com/sleepywear/open-health/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT license" /></a>
+  <a href="https://github.com/sleepywear/ios"><img src="https://img.shields.io/badge/sleepywear-iOS-7356bf" alt="sleepywear iOS" /></a>
+  <a href="https://sleepywear.vercel.app"><img src="https://img.shields.io/badge/docs-sleepywear.vercel.app-blue" alt="sleepywear guides" /></a>
+</p>
+
+This is the [sleepywear](https://github.com/sleepywear) fork of [Th0rgal/open_health](https://github.com/Th0rgal/open_health). The sleepywear iOS app uses its Rust core and summaries.
+
 Your health data, on your own devices.
 
 A native iOS app and local web dashboard for Oura: sleep, activity, heart rate,
